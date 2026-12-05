@@ -107,7 +107,7 @@ Performance comparison was conducted to select the most effective model for chur
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/reddyhaneesh247/customer-churn-prediction.git
+git clone https://github.com/Alfred0920-coder/customer-churn-prediction.git
 cd customer-churn-prediction
 ```
 
